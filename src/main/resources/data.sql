@@ -1,0 +1,1 @@
+insert into calculators(cpu, motherboard, ram, storage) values ("Intel i7 Gen 9", "Asus Aorus", "Corsair 16GB 3222MHz", "SSD 1TB");
