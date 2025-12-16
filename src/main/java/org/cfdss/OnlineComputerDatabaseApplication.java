@@ -1,4 +1,4 @@
-package org.cfdss.onlinecomputerdatabase;
+package org.cfdss;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -9,5 +9,4 @@ public class OnlineComputerDatabaseApplication {
     public static void main(String[] args) {
         SpringApplication.run(OnlineComputerDatabaseApplication.class, args);
     }
-
 }
